@@ -1,0 +1,26 @@
+**#fff**
+_**#000**_
+_**#a020f0**_
+_**#333**_
+_**#4b0082**_
+_**#7b7b7b**_
+_**#504353**_
+_**#fdb813**_
+_**#bdf500**_
+_**#ff69b4**_
+
+{|
+|-
+|style="background: #a020f011; color:pink; width:111px; font-size:111px;"| [[.hon ❎]]
+|style="background: #a020f033; color:pink; width:111px; font-size:111px;"| [[.old ☆]]
+|style="background: #a020f077; color:pink; width:111px; font-size:111px;"| [[.json.v ❌]]
+|style="background: #a020f0aa; color:pink; width:111px; font-size:111px;"| [[in.dex ⭕]]
+|style="background: #a020f0cc; color:pink; width:111px; font-size:111px;"| [[.html 🔴]]
+|style="background: #a020f0ff; color:pink; width:111px; font-size:111px;"| [[.s333 💢]]
+|}
+
+ schadenfreude ⭕ 💢 🔴 ❌ ☆ ❎ ✖ ✕ △ 罰 × ×(⋅), 𝑓(×), or Ƒ(∗)
+
+ "a steward of the character" - black widow making of
+
+☕
