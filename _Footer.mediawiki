@@ -8,7 +8,7 @@
 
 {|
 |-
-|style="background: #86608E; color:#00f; font-size:23px;"| ⬤◯⬤ lu https://en.wikipedia.org/wiki/Lu_(music)
+|style="background: #86608E; color:#00f; font-size:23px;"| 🚽 ⬤◯⬤ lu https://en.wikipedia.org/wiki/Lu_(music)
 |-
 |style="background: #86608E; color:#0f0; font-size:23px;"| ⬤◯⬤ k00
 |-
